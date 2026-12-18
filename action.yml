@@ -27,7 +27,7 @@ runs:
         chmod 700 ~/.ssh
         printf '%s\n' "$TANGLED_SSH_KEY" > ~/.ssh/tangled_key
         chmod 600 ~/.ssh/tangled_key
-        ssh-keyscan tangled.org >> ~/.ssh/known_hosts 2>/dev/null
+        ssh-keyscan tangled.org >> ~/.ssh/known_hosts
 
     - name: Mirror to tangled
       shell: bash
